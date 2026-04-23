@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Paradigms Explained</title>
+    <meta name="description" content="An interactive guide to Supervised, Unsupervised, and Reinforcement Learning with animations.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="panel hero-panel" id="hero">
+            <div class="content">
+                <h1 class="glitch" data-text="Machine Learning">Machine Learning</h1>
+                <p class="subtitle">Demystified Through Interactive Visuals</p>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="arrow"></div>
+                </div>
+            </div>
+            <!-- Background particle effect canvas -->
+            <canvas id="hero-canvas"></canvas>
+        </section>
+
+        <!-- Supervised Learning Section -->
+        <section class="panel supervised-panel" id="supervised">
+            <div class="content-split">
+                <div class="text-content">
+                    <h2>Supervised Learning</h2>
+                    <p>Learning from <span class="highlight cyan">labeled data</span>. The algorithm is given inputs along with the correct outputs (labels). It learns the mapping function from the input to the output.</p>
+                    <ul class="feature-list">
+                        <li><strong>Goal:</strong> Predict outcomes for new, unseen data.</li>
+                        <li><strong>Analogy:</strong> A student learning with a teacher providing the correct answers.</li>
+                        <li><strong>Use Cases:</strong> Image classification, spam detection, price prediction.</li>
+                    </ul>
+                    <button class="action-btn cyan-btn" id="btn-supervised">Train Model</button>
+                </div>
+                <div class="visual-content">
+                    <div class="canvas-container">
+                        <canvas id="canvas-supervised" width="500" height="400"></canvas>
+                        <div class="overlay-text" id="supervised-status">Awaiting Training...</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unsupervised Learning Section -->
+        <section class="panel unsupervised-panel" id="unsupervised">
+            <div class="content-split reverse">
+                <div class="text-content">
+                    <h2>Unsupervised Learning</h2>
+                    <p>Finding hidden patterns in <span class="highlight magenta">unlabeled data</span>. The algorithm is given data without explicit instructions on what to do with it.</p>
+                    <ul class="feature-list">
+                        <li><strong>Goal:</strong> Discover the underlying structure or distribution in the data.</li>
+                        <li><strong>Analogy:</strong> Sorting a mixed bag of coins by size and color without knowing their value.</li>
+                        <li><strong>Use Cases:</strong> Customer segmentation, anomaly detection, recommendation systems.</li>
+                    </ul>
+                    <button class="action-btn magenta-btn" id="btn-unsupervised">Find Clusters</button>
+                </div>
+                <div class="visual-content">
+                    <div class="canvas-container">
+                        <canvas id="canvas-unsupervised" width="500" height="400"></canvas>
+                        <div class="overlay-text" id="unsupervised-status">Unstructured Data</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reinforcement Learning Section -->
+        <section class="panel reinforcement-panel" id="reinforcement">
+            <div class="content-split">
+                <div class="text-content">
+                    <h2>Reinforcement Learning</h2>
+                    <p>Learning through <span class="highlight emerald">trial and error</span>. An agent interacts with an environment, receiving rewards for good actions and penalties for bad ones.</p>
+                    <ul class="feature-list">
+                        <li><strong>Goal:</strong> Maximize total cumulative reward over time.</li>
+                        <li><strong>Analogy:</strong> Training a dog with treats and scoldings.</li>
+                        <li><strong>Use Cases:</strong> Game AI (Chess, Go), robotics, self-driving cars.</li>
+                    </ul>
+                    <button class="action-btn emerald-btn" id="btn-reinforcement">Start Episode</button>
+                </div>
+                <div class="visual-content">
+                    <div class="canvas-container">
+                        <canvas id="canvas-reinforcement" width="500" height="400"></canvas>
+                        <div class="score-board">Score: <span id="rl-score">0</span></div>
+                        <div class="overlay-text" id="reinforcement-status">Agent Ready</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
